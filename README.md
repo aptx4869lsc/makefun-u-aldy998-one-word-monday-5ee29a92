@@ -12,4 +12,4 @@ Entry for the make.fun bounty [u-aldy998-one-word-monday-5ee29a92](https://make.
 python3 main.py
 ```
 
-This writes the single word `heavy` to `/output/entry.txt`.
+This writes a single word, `heavy`, to `/output/entry.txt`.
