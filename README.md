@@ -9,7 +9,5 @@ Entry for the make.fun bounty [u-aldy998-one-word-monday-5ee29a92](https://make.
 ## Run
 
 ```
-python3 main.py
+node --experimental-strip-types main.ts
 ```
-
-Writes a single word to `/output/entry.txt`.
