@@ -9,5 +9,7 @@ Entry for the make.fun bounty [u-aldy998-one-word-monday-5ee29a92](https://make.
 ## Run
 
 ```
-node --experimental-strip-types main.ts
+python3 main.py
 ```
+
+Writes the single word `heavy` to `/output/entry.txt`.
